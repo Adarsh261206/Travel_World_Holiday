@@ -186,7 +186,7 @@ function PackagePage() {
                     </div>
                     <div>
                       <p className="text-[0.58rem] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                        Child below 11
+                        {offer.childNote}
                       </p>
                       <p className="mt-1 font-display text-xl">{formatINR(offer.childPrice)}</p>
                     </div>

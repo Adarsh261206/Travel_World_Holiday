@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowUpRight, BadgeCheck, CalendarDays, Phone, Users } from "lucide-react";
-import heroImg from "@/assets/site/bali.jpg";
+import heroImg from "@/assets/site/kashmir.jpg";
 import { CtaBand } from "@/components/site/CtaBand";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
@@ -9,7 +9,7 @@ import { offer, packages, site } from "@/lib/site-data";
 
 const title = "Current Offers — Travel World Holidays";
 const description =
-  "Diwali in Bali: a limited departure from 11 to 16 November 2026 with return airfare, all meals, sightseeing and transfers included.";
+  "Winter in Kashmir: a limited departure from 12 to 17 December 2026 across Srinagar, Gulmarg and Pahalgam, with hotels, meals and sightseeing included.";
 
 export const Route = createFileRoute("/offers")({
   head: () => ({
@@ -59,11 +59,11 @@ function OffersPage() {
           <Reveal>
             <div>
               <span className="eyebrow text-forest">The departure</span>
-              <h2 className="display-md mt-4 text-balance">Five nights. Two sides of Bali.</h2>
+              <h2 className="display-md mt-4 text-balance">Five nights in the valley.</h2>
               <p className="mt-5 max-w-2xl text-[0.95rem] leading-relaxed text-muted-foreground">
-                A limited group departure over Diwali, staying in Kuta and Ubud. Return airfare, all
-                meals, sightseeing, transfers and visa-on-arrival support are included — so the only
-                thing left to plan is what to see from the pool.
+                A winter departure across Srinagar, Gulmarg and Pahalgam. Hotels, breakfast and
+                dinner, and an AC vehicle with a driver are included — the mountain details are left
+                to us.
               </p>
 
               <div className="mt-8 grid gap-4 sm:grid-cols-3">
@@ -86,7 +86,7 @@ function OffersPage() {
                   <p className="mt-3 text-[0.58rem] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
                     Availability
                   </p>
-                  <p className="mt-1 font-display text-xl">Limited seats</p>
+                  <p className="mt-1 font-display text-xl">Limited departures</p>
                 </div>
               </div>
 
@@ -178,23 +178,26 @@ function OffersPage() {
       <section className="bg-card px-5 py-20 sm:px-8 sm:py-24">
         <div className="mx-auto max-w-[100rem]">
           <div className="border-b border-border pb-5">
-            <span className="eyebrow text-forest">Bali, briefly</span>
+            <span className="eyebrow text-forest">Kashmir in winter</span>
             <h2 className="display-md mt-3">What the five nights look like.</h2>
           </div>
           <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {[
               {
-                title: "Kuta",
-                body: "Beach time, sunsets and an easy introduction to the island.",
+                title: "Srinagar",
+                body: "Dal Lake, houseboats and the Mughal gardens in winter light.",
               },
-              { title: "Ubud", body: "Rice terraces, temples and a slower green interior." },
               {
-                title: "The table",
-                body: "All meals included, with time left for your own discoveries.",
+                title: "Gulmarg",
+                body: "Snow, the gondola and the quiet of the upper meadows.",
+              },
+              {
+                title: "Pahalgam",
+                body: "Pine valleys, the Lidder river and slow mountain mornings.",
               },
               {
                 title: "The details",
-                body: "Transfers, sightseeing and visa-on-arrival support handled.",
+                body: "Hotels, breakfast and dinner, and a private vehicle handled.",
               },
             ].map((card, index) => (
               <Reveal key={card.title} delay={index * 0.05}>

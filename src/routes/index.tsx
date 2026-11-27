@@ -13,7 +13,7 @@ import {
   Users,
 } from "lucide-react";
 import heroImg from "@/assets/site/switzerland.jpg";
-import offerImg from "@/assets/site/bali.jpg";
+import offerImg from "@/assets/site/kashmir.jpg";
 import ctaImg from "@/assets/site/kerala.jpg";
 import { DestinationCard } from "@/components/site/DestinationCard";
 import { PackageCard } from "@/components/site/PackageCard";
@@ -142,8 +142,8 @@ function HomePage() {
             <span className="eyebrow text-forest">Limited departure</span>
             <ArrowUpRight className="h-4 w-4 text-forest transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </div>
-          <p className="mt-3 font-display text-3xl leading-none">Diwali in Bali</p>
-          <p className="mt-2 text-xs text-muted-foreground">11–16 November 2026 · 5 nights</p>
+          <p className="mt-3 font-display text-3xl leading-none">{offer.title}</p>
+          <p className="mt-2 text-xs text-muted-foreground">{offer.dates} · 5 nights</p>
           <div className="mt-4 flex items-end justify-between border-t border-border pt-4">
             <div>
               <p className="text-[0.56rem] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
@@ -247,7 +247,7 @@ function HomePage() {
           <div className="relative min-h-[22rem] lg:min-h-[34rem]">
             <img
               src={offerImg}
-              alt="Bali temple at sunset"
+              alt="Dal Lake, Kashmir"
               loading="lazy"
               className="absolute inset-0 h-full w-full object-cover"
             />

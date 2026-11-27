@@ -16,7 +16,7 @@ The site covers the full business: domestic and international destinations, cura
 | `/packages/$slug`     | Package detail with inclusions, exclusions, price tiers and enquiry sidebar     |
 | `/services`           | Travel, business/MICE and event services                                        |
 | `/car-rentals`        | Chauffeur-driven car and coach rentals                                          |
-| `/offers`             | Current limited departure (Diwali in Bali, 11–16 November 2026)                 |
+| `/offers`             | Current winter departure (Winter in Kashmir, 12–17 December 2026)               |
 | `/contact`            | Contact details, office locations, enquiry form, FAQ                            |
 
 ## Stack
